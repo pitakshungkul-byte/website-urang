@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK Santana 2 Cibatu - Sekolah Kejuruan Unggulan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config({
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e40af',
+                        secondary: '#3b82f6',
+                        accent: '#f59e0b',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        })
+    </script>
+    <style>
+        * {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .gradient-hero {
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 50%, #60a5fa 100%);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #1e40af, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(30, 64, 175, 0.2);
+        }
+        .img-zoom {
+            overflow: hidden;
+        }
+        .img-zoom img {
+            transition: transform 0.5s ease;
+        }
+        .img-zoom:hover img {
+            transform: scale(1.1);
+        }
+        .blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(60px);
+            opacity: 0.5;
+            animation: float 6s infinite ease-in-out;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+        }
+        .navbar-scrolled {
+            background: rgba(255, 255, 255, 0.98);
+            box-shadow: 0 4px 500px rgba(0, 0, 0, 0.1);
+        }
+        .timeline-line {
+            background: linear-gradient(to bottom, #1e40af, #3b82f6);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg">
+                       <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg overflow-hidden">
+    <img src="santana.png" alt="Logo SMK Santana 2" class="w-full h-full object-cover">
+</div>
+                    </div>
+                    <div> 
+                        <h1 class="font-bold text-white text-lg nav-title">SMK Santana 2</h1>
+                        <p class="text-xs text-blue-200 nav-subtitle">Cibatu</p>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#beranda" class="text-white hover:text-accent transition nav-link">Beranda</a>
+                    <a href="#profil" class="text-white hover:text-accent transition nav-link">Profil</a>
+                    <a href="#jurusan" class="text-white hover:text-accent transition nav-link">Jurusan</a>
+                    <a href="#galeri" class="text-white hover:text-accent transition nav-link">Galeri</a>
+                    <a href="#kontak" class="text-white hover:text-accent transition nav-link">Kontak</a>
+                    <a href="#kontak" class="bg-accent text-white px-6 py-2 rounded-full hover:bg-amber-500 transition shadow-lg nav-btn">Hubungi Kami</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-xl">
+            <div class="px-4 py-6 space-y-4">
+                <a href="#beranda" class="block text-black-800 hover:text-primary transition py-2">Beranda</a>
+                <a href="#profil" class="block text-gray-800 hover:text-primary transition py-2">Profil</a>
+                <a href="#jurusan" class="block text-gray-800 hover:text-primary transition py-2">Jurusan</a>
+                <a href="#galeri" class="block text-gray-800 hover:text-primary transition py-2">Galeri</a>
+                <a href="#kontak" class="block text-gray-800 hover:text-primary transition py-2">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="relative min-h-screen gradient-hero overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="blob w-72 h-72 bg-yellow-400 top-20 left-10"></div>
+        <div class="blob w-96 h-96 bg-blue-400 top-40 right-10" style="animation-delay: 2s;"></div>
+        <div class="blob w-64 h-64 bg-white bottom-20 left-1/3" style="animation-delay: 4s;"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20 min-h-screen flex items-center">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-white">
+                    <span class="inline-block bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm mb-6">
+                        🎓 Selamat Datang di SMK Santana 2 Cibatu
+                    </span>
+                    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+                        Mewujudkan<br>
+                        <span class="text-accent">Generasi Unggul</span><br>
+                        dan Berkarakter
+                    </h1>
+                    <p class="text-lg text-blue-100 mb-8 max-w-lg">
+                        SMK Santana 2 Cibatu berkomitmen menghasilkan lulusan yang kompeten, profesional, dan siap menghadapi tantangan dunia kerja dengan berbagai program kejuruan terbaik.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#jurusan" class="bg-accent hover:bg-amber-500 text-white px-8 py-4 rounded-full font-semibold transition shadow-xl hover:shadow-2xl flex items-center gap-2">
+                            <span>Lihat Jurusan</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#profil" class="bg-white/20 backdrop-blur-sm hover:bg-white/30 text-white px-8 py-4 rounded-full font-semibold transition border border-white/30 flex items-center gap-2">
+                            <i class="fas fa-play-circle"></i>
+                            <span>Pelajari Lebih</span>
+                        </a>
+                    </div>
+                    
+                    <!-- Stats -->
+                    <div class="grid grid-cols-3 gap-6 mt-12">
+                        <div class="text-center">
+                            <h3 class="text-3xl md:text-4xl font-bold">500+</h3>
+                            <p class="text-blue-200 text-sm">Siswa Aktif</p>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="text-3xl md:text-4xl font-bold">50+</h3>
+                            <p class="text-blue-200 text-sm">Guru Profesional</p>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="text-3xl md:text-4xl font-bold">95%</h3>
+                            <p class="text-blue-200 text-sm">Terlacak Kerja</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hidden lg:block relative">
+                    <div class="relative">
+                        <!-- Main Image Card -->
+                        <div class="bg-white rounded-3xl p-4 shadow-2xl transform rotate-3 hover:rotate-0 transition duration-500">
+                            <img src="gedung.jpeg" 
+                                 alt="Gedung SMK Santana 2" 
+                                 class="rounded-2xl w-full h-80 object-cover">
+                        </div>
+                        <!-- Floating Cards -->
+                        <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl p-4 shadow-xl animate-bounce" style="animation-duration: 3s;">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-graduation-cap text-green-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-gray-800">Akreditasi</p>
+                                    <p class="text-sm text-green-600">A (Unggul)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="absolute -top-4 -right-4 bg-white rounded-2xl p-4 shadow-xl animate-bounce" style="animation-duration: 4s;">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-certificate text-blue-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-gray-800">ISO 9001</p>
+                                    <p class="text-sm text-blue-600">Certified</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Wave Bottom -->
+        <div class="absolute bottom-0 left-0 w-full">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="#F9FAFB"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Profil Section -->
+    <section id="profil" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="inline-block bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                    TENTANG KAMI
+                </span>
+                <h2 class="text-4xl md:text-5xl font-bold gradient-text mb-4">Profil Sekolah</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-primary to-secondary mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <img src="upacara.jpeg" 
+                                 alt="Kegiatan belajar" 
+                                 class="rounded-2xl shadow-lg w-full h-48 object-cover">
+                            <img src="lab.jpeg" 
+                                 alt="Laboratorium" 
+                                 class="rounded-2xl shadow-lg w-full h-36 object-cover">
+                        </div>
+                        <div class="space-y-4 mt-8">
+                            <img src="lapang.jpeg" 
+                                 alt="upacara" 
+                                 class="rounded-2xl shadow-lg w-full h-36 object-cover">
+                            <img src="gedung.jpeg" 
+                                 alt="Gedung sekolah" 
+                                 class="rounded-2xl shadow-lg w-full h-48 object-cover">
+                        </div>
+                    </div>
+                    <!-- Experience Badge -->
+                    <div class="absolute -bottom-6 left-1/2 transform -translate-x-1/2 bg-primary text-white px-8 py-4 rounded-2xl shadow-xl">
+                        <div class="text-center">
+                            <h3 class="text-3xl font-bold"></h3>
+                            <p class="text-sm text-blue-200"></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-12 lg:mt-0">
+                    <h3 class="text-3xl font-bold text-gray-800 mb-6">
+                        Membangun Masa Depan Melalui <span class="text-primary">Pendidikan Berkualitas</span>
+                    </h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        SMK Santana 2 Cibatu merupakan sekolah kejuruan yang terletak di kawasan Cibatu, Kabupaten Garut. Didirikan dengan visi untuk menjadi lembaga pendidikan vokasi terdepan yang menghasilkan tenaga kerja profesional dan kompeten.
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Dengan fasilitas moderna dan pengajar berpengalaman, kami berkomitmen untuk memberikan pendidikan terbaik yang relevans dengan kebutuhan industri dan dunia kerja saat ini.
+                    </p>
+                    
+                    <!-- Visi Misi -->
+                   <div class="bg-white border-l-4 border-primary p-6 rounded-xl shadow-lg">
+                            <h4 class="font-bold text-xl mb-3 text-gray-800 flex items-center gap-2">
+                                <i class="fas fa-bullseye text-primary"></i> Visi
+                            </h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                                    <span>Mencetak insan terampil,berkarakter,beriman,bertakwa dan berwawasan global yang siap bekerja secara profesional dan mampu berwira usaha</span>
+                                </li>
+                                
+
+                        <div class="bg-white border-l-4 border-primary p-6 rounded-xl shadow-lg">
+                            <h4 class="font-bold text-xl mb-3 text-gray-800 flex items-center gap-2">
+                                <i class="fas fa-bullseye text-primary"></i> Misi
+                            </h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                                    <span>Menyelenggarakan pendidikan untuk menghasilkan lulusan yang memiliki sikap sosial dan sikap sepiritual yang baik.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                                    <span>menghasilkan lulusan yang mampu berwirausaha secara mandiri.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                                    <span>menghasilkan luluan yang siap bekerja secara profesional ditataran ragion,nasional dan internasional.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jurusan Section -->
+    <section id="jurusan" class="py-24 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="inline-block bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-semibold mb-4">KOMPETENSI KEAHLIAN</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Pilih Masa Depanmu</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">Kami menyediakan program keahlian yang relevan dengan kebutuhan industri masa kini.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- TKJ -->
+                <div class="card-hover bg-white rounded-3xl p-8 border border-gray-100 shadow-xl group">
+                    <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+                        <i class="fas fa-network-wired text-primary text-2xl group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Teknik Komputer & Jaringan</h3>
+                    <p class="text-gray-600 mb-6">Mempelajari instalasi jaringan, administrasi server, keamanan siber, dan troubleshooting perangkat keras.</p>
+                    <ul class="text-sm text-gray-500 space-y-2 mb-6">
+                        <li><i class="fas fa-check text-primary mr-2"></i> Mikrotik & Cisco</li>
+                        <li><i class="fas fa-check text-primary mr-2"></i> Cloud Computing</li>
+                    </ul>
+                </div>
+
+                <!-- RPL -->
+                <div class="card-hover bg-white rounded-3xl p-8 border border-gray-100 shadow-xl group">
+                    <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-purple-600 transition-colors duration-300">
+                        <i class="fas fa-code text-purple-600 text-2xl group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Rekayasa Perangkat Lunak</h3>
+                    <p class="text-gray-600 mb-6">Fokus pada pembuatan aplikasi web, mobile, desktop, serta pengelolaan basis data tingkat lanjut.</p>
+                    <ul class="text-sm text-gray-500 space-y-2 mb-6">
+                        <li><i class="fas fa-check text-purple-600 mr-2"></i> Web Development</li>
+                        <li><i class="fas fa-check text-purple-600 mr-2"></i> Mobile Apps</li>
+                    </ul>
+                </div>
+
+                <!-- OTKP/Akuntansi -->
+                <div class="card-hover bg-white rounded-3xl p-8 border border-gray-100 shadow-xl group">
+                    <div class="w-16 h-16 bg-amber-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-accent transition-colors duration-300">
+                        <i class="fas fa-briefcase text-accent text-2xl group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Manajemen Perkantoran</h3>
+                    <p class="text-gray-600 mb-6">Mempelajari tata kelola administrasi, kearsipan digital, komunikasi bisnis, dan manajemen perkantoran modern.</p>
+                    <ul class="text-sm text-gray-500 space-y-2 mb-6">
+                        <li><i class="fas fa-check text-accent mr-2"></i> Public Relations</li>
+                        <li><i class="fas fa-check text-accent mr-2"></i> Digital Filing</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri Section -->
+    <section id="galeri" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div>
+                    <span class="inline-block bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-semibold mb-4">GALERI KEGIATAN</span>
+                    <h2 class="text-4xl font-bold text-gray-800">Momen Terbaik Kami</h2>
+                
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="img-zoom rounded-2xl h-64 shadow-lg">
+                    <img src="pramuka.jpg" class="w-full h-full object-cover" alt="Siswa 1">
+                </div>
+                <div class="img-zoom rounded-2xl h-64 shadow-lg md:mt-8">
+                    <img src="paskib.jpg" class="w-full h-full object-cover" alt="Siswa 2">
+                </div>
+                <div class="img-zoom rounded-2xl h-64 shadow-lg">
+                    <img src="tari.jpg" class="w-full h-full object-cover" alt="Siswa 3">
+                </div>
+                <div class="img-zoom rounded-2xl h-64 shadow-lg md:mt-8">
+                    <img src="kemping.jpeg" class="w-full h-full object-cover" alt="Siswa 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section id="kontak" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-primary rounded-[3rem] p-8 md:p-16 overflow-hidden relative">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-32 -mt-32"></div>
+                
+                <div class="relative grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="text-black">
+                        <h2 class="text-4xl font-bold mb-6">Hubungi Kami Sekarang</h2>
+                        <p class="text-black-100 mb-8">Punya pertanyaan seputar pendaftaran atau informasi lainnya? Tim kami siap membantu Anda.</p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-black/20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <span>Jl.siliwangi no 92,keresek, kecamatan cibatu</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-black/20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <span>(0262) 1234567</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-black/20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <span>info@smksantana2cibatu.sch.id</span>
+                            </div>
+                        </div>
+                    </div>
+
+                  
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <h2 class="text-2xl font-bold text-white mb-6">SMK Santana 2 Cibatu</h2>
+                    <p class="mb-6 max-w-sm">Membentuk tenaga kerja profesional yang siap bersaing di era digital dengan bekal iman dan takwa.</p>
+                    
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold mb-6">Jam Operasional</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li>Senin - Jumat: 07.00 - 15.00</li>
+                        <li>Sabtu - minggu: libur</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-sm">
+                <p>&copy; 2026 SMK Santana 2 Cibatu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.onscroll = function() {
+            const nav = document.getElementById('navbar');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const navTitle = document.querySelector('.nav-title');
+            const navSubtitle = document.querySelector('.nav-subtitle');
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+
+            if (window.pageYOffset > 50) {
+                nav.classList.add('navbar-scrolled');
+                navTitle.classList.replace('text-white', 'text-primary');
+                navSubtitle.classList.replace('text-blue-200', 'text-gray-500');
+                mobileBtn.classList.replace('text-white', 'text-primary');
+                navLinks.forEach(link => link.classList.replace('text-white', 'text-gray-800'));
+            } else {
+                nav.classList.remove('navbar-scrolled');
+                navTitle.classList.replace('text-primary', 'text-white');
+                navSubtitle.classList.replace('text-gray-500', 'text-blue-200');
+                mobileBtn.classList.replace('text-primary', 'text-white');
+                navLinks.forEach(link => link.classList.replace('text-gray-800', 'text-white'));
+            }
+        };
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close menu when clicking link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
